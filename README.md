@@ -6,7 +6,7 @@ A balance agent for League of Legends that only ships patches it can verify. Bui
 
 - **Live demo:** https://claude.ai/artifact/YJteopG5KedGc9x8W8gVNJ
 - **Slides:** https://claude.ai/artifact/EAxUyowjSTiZp9Ctk4qiax
-- **Video:** [video link]
+- **Video:** https://www.youtube.com/watch?v=ZuLDNsTKKRE
 - **Code:** this repo
 
 ## What it does
