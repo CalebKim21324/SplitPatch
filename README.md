@@ -1,13 +1,17 @@
 # SplitPatch
 
+[![tests](https://github.com/CalebKim21324/SplitPatch/actions/workflows/tests.yml/badge.svg)](https://github.com/CalebKim21324/SplitPatch/actions/workflows/tests.yml)
+
 A balance agent for League of Legends that only ships patches it can verify. Built for DevHacks '26, Riot Games Track 2 (agentic development).
+
+![The demo's agent run for Blitzcrank: the stats it read, the rule that flagged him, and the changes it tried in the simulator](docs/screenshots/agent-run.jpg)
 
 ## Try it out
 
 - **Live demo:** https://claude.ai/artifact/YJteopG5KedGc9x8W8gVNJ
 - **Slides:** https://claude.ai/artifact/EAxUyowjSTiZp9Ctk4qiax
 - **Video:** https://www.youtube.com/watch?v=ZuLDNsTKKRE
-- **Code:** this repo
+- **Case study:** https://kimcaleb.com/projects/splitpatch
 
 ## What it does
 
@@ -21,7 +25,13 @@ Every patch, SplitPatch:
 
 Raw Reddit text never reaches the agent. Posts are turned into fixed complaint tags first, which also blocks prompt injection.
 
+| The patch notes it writes | What the checkers catch |
+| --- | --- |
+| ![Patch notes for Blitzcrank and Ezreal, each change marked as verified](docs/screenshots/patch-notes.jpg) | ![15 of 15 bad patches rejected, and 8 of 8 wrong patch notes caught](docs/screenshots/safety-checks.jpg) |
+
 ## Results (patch 26.23, built from 26.22 data)
+
+![Every champion by pick rate and win rate, with the flagged ones in color and the six patched ones circled](docs/screenshots/roster-scan.jpg)
 
 - 171 champions scanned on 26.22 data, 27 flagged, 6 changed for patch 26.23. All 6 passed the verifier and the notes checker on the first try.
 - The verifier rejected 15 of 15 planted bad patches.
