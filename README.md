@@ -63,3 +63,7 @@ python eval/workflow_data.py && python eval/build_page.py   # build the demo pag
 ```
 
 See `PLAN.md` and `docs/WORKFLOW.md` for the design.
+
+## License
+
+[MIT](LICENSE)
